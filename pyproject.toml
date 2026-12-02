@@ -1,0 +1,18 @@
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ecommerce-order-monitoring"
+description = "Real-time E-Commerce Order Monitoring Platform"
+version = "0.1.1"
+requires-python = ">=3.11,<3.13"
+
+[project.scripts]
+bronze_job = "src.jobs.bronze_job:main"
+silver_job = "src.jobs.silver_job:main"
+gold_job = "src.jobs.gold_job:main"
+
+[tool.setuptools.packages.find]
+include = ["src*"]

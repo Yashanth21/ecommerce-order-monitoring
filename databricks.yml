@@ -1,0 +1,19 @@
+bundle:
+  name: ecommerce_order_monitoring
+
+include:
+  - resources/*.yml
+
+# Build the Python wheel automatically
+artifacts:
+  default:
+    type: whl
+    build: python -m pip wheel . --no-deps --wheel-dir dist
+    path: .
+
+targets:
+  dev:
+    mode: development
+    default: true
+    workspace:
+      host: https://dbc-1acc77ef-d0be.cloud.databricks.com
