@@ -16,3 +16,8 @@ gold_job = "src.jobs.gold_job:main"
 
 [tool.setuptools.packages.find]
 include = ["src*"]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0"
+]
